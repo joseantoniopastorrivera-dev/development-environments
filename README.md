@@ -1,29 +1,53 @@
-# Entornos de Desarrollo - 1º DAM
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Development Environments: ED, 1st year of DAM, IDEs, testing, Git and UML" width="100%">
+</p>
 
-Repositorio dedicado a la configuración de entornos, prácticas, documentación y herramientas de desarrollo para el módulo de Entornos de Desarrollo de 1º de DAM (Desarrollo de Aplicaciones Multiplataforma).
+<p align="center"><b>Environment setup, practicals and documentation for the Development Environments module.</b></p>
 
-## 📁 Estructura del Repositorio
+1st year of DAM (Multiplatform Application Development). The repository follows the learning outcomes (RA) and their practical blocks.
 
-El contenido se organiza de manera modular por Resultados de Aprendizaje (RA) y bloques prácticos:
+---
 
-* **`RA2-Instalacion-Configuracion-y-Automatizacion/`**: Instalación, análisis y configuración de Entornos de Desarrollo integrados (IDEs).
-* **`RA3-Verificacion-Funcionamiento-Pruebas-Depuración/`**: Pruebas de software, depuración y verificación del correcto funcionamiento del código.
-* **`ra4a-control-de-versiones-git-y-github/`**: Prácticas de control de versiones con Git, flujos de trabajo en GitHub y uso de herramientas de apoyo (incluyendo hoja de referencia rápida).
-* **`ra4b-proyecto-fenix-refactorizacion/`**: Prácticas del Proyecto Fénix enfocadas en la refactorización de código limpio.
-* **`ra5a-uml-a-codigo/`**: Ingeniería hacia adelante, transformación de modelos UML a código fuente.
-* **`ra5b-codigo-a-uml/`**: Ingeniería inversa para la obtención de diagramas UML a partir de código.
-* **`RA6.1a-Casos-de-Usos-Biblioteca/` & `RA6.1b-Casos-de-Usos-Hospital/`**: Modelado de casos de uso (relaciones include/extend y herencia).
-* **`ra6-2a-diagrama-secuencia-cajero/` & `ra6-2b-diagrama-secuencia-vuelos/`**: Diagramas de secuencia para la modelización del comportamiento dinámico.
-* **`ra6-3a-diagrama-actividades-soporte/` & `ra6-3b-diagrama-actividades-onboarding/`**: Diagramas de actividades para flujos de procesos.
-* **`ra6-4a-diagrama-estados-expendedora/` & `ra6-4b-diagrama-estados-cerradura/`**: Diagramas de transición de estados.
+## Learning outcomes
 
-## 🛠️ Entorno y Tecnologías
+| Folder | Outcome | Topics |
+| --- | --- | --- |
+| `ra2-instalacion-configuracion-y-automatizacion-ides/` | RA2 | Installing, analysing and configuring integrated development environments (IDEs) |
+| `ra3-verificacion-funcionamiento-pruebas-depuracion/` | RA3 | Software testing, debugging and checking that the code works |
+| `ra4a-control-de-versiones-git-y-github/` | RA4 | Version control with Git, GitHub workflows and supporting tools |
+| `ra4b-proyecto-fenix-refactorizacion/` | RA4 | Project Fénix: refactoring towards clean code |
+| `ra5a-uml-a-codigo/` | RA5 | Forward engineering: from UML models to source code |
+| `ra5b-codigo-a-uml/` | RA5 | Reverse engineering: from code to UML diagrams |
 
-* **Herramientas e IDEs:** Visual Studio Code / Eclipse
-* **Control de Versiones:** Git / GitHub / GitHub Desktop / Git Bash
-* **Modelado:** PlantUML / Herramientas de diagramación UML
+<details>
+<summary><b>RA6: UML behaviour diagrams</b></summary>
 
-## 👥 Autores y Colaboradores
+| Folders | Diagram |
+| --- | --- |
+| `ra6-1a-casos-de-uso-biblioteca/` and `ra6-1b-casos-de-uso-hospital/` | Use cases, with include, extend and inheritance relationships |
+| `ra6-2a-diagrama-secuencia-cajero/` and `ra6-2b-diagrama-secuencia-vuelos/` | Sequence diagrams for dynamic behaviour |
+| `ra6-3a-diagrama-actividades-soporte/` and `ra6-3b-diagrama-actividades-onboarding/` | Activity diagrams for process flows |
+| `ra6-4a-diagrama-estados-expendedora/` and `ra6-4b-diagrama-estados-cerradura/` | State transition diagrams |
 
-* **Autor principal:** José Antonio Pastor Rivera (`joseantoniopastorrivera-dev`)
-* **Simulación académica de rol/colaborador:** TawnySwine (utilizado para pruebas de control de versiones y flujos de trabajo en prácticas del módulo).
+</details>
+
+A Git quick reference sits at the root: [`github-git-cheat-sheet.pdf`](github-git-cheat-sheet.pdf).
+
+---
+
+## Stack
+
+| Area | Tools |
+| --- | --- |
+| IDEs | Visual Studio Code, Eclipse |
+| Version control | Git, GitHub, GitHub Desktop, Git Bash |
+| Modelling | PlantUML and UML diagramming tools |
+
+---
+
+## Team
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Author |
+| <img src="https://github.com/TawnySwine.png?size=120" width="60" height="60" alt="TawnySwine"> | **TawnySwine** | [@TawnySwine](https://github.com/TawnySwine) | Collaborator account for practising version-control workflows |
