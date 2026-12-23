@@ -46,9 +46,9 @@ Render a diagram from its `.puml` source with the PlantUML extension for VS Code
 
 | Folder | Outcome | Practical | Key idea |
 | --- | --- | --- | --- |
-| `ra2-instalacion-configuracion-y-automatizacion-ides/` | RA2 | Install and customise VS Code and IntelliJ IDEA; `HolaMundo.py` and the `mejora-hola-mundo/` theme screenshots | The IDE adapts to the developer |
-| `ra3-verificacion-funcionamiento-pruebas-depuracion/` | RA3 | `Calculadora` and `GestorFacturas` with JUnit 5 tests and a Mockito mock | A test proves behaviour; a mock isolates it |
-| `ra4a-control-de-versiones-git-y-github/` | RA4 | First Git repository, commits, branches and GitHub, step by step | Every change leaves a trace |
+| `ra2-instalacion-configuracion-y-automatizacion-ides/` | RA2 | Install and customise VS Code and IntelliJ IDEA; `HolaMundo.py` and the `mejora-hola-mundo/` theme screenshots | Each developer can customise the IDE |
+| `ra3-verificacion-funcionamiento-pruebas-depuracion/` | RA3 | `Calculadora` and `GestorFacturas` with JUnit 5 tests and a Mockito mock | Tests check behaviour; a mock stands in for a dependency |
+| `ra4a-control-de-versiones-git-y-github/` | RA4 | First Git repository, commits, branches and GitHub, step by step | Git records every committed change |
 | `ra4b-proyecto-fenix-refactorizacion/` | RA4 | Project Fénix: refactor `ProcesadorUsuarios` into a Maven project with tests, Javadoc and a CI workflow | Refactor only under green tests |
 | `ra5a-uml-a-codigo/` | RA5 | Logistics class diagram turned into Java classes | Forward engineering: model first |
 | `ra5b-codigo-a-uml/` | RA5 | Workshop Java classes turned into a class diagram | Reverse engineering: code first |
