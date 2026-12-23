@@ -2,9 +2,9 @@
   <img src="docs/assets/header.svg" alt="Development Environments: ED, 1st year of DAM, IDEs, testing, Git and UML" width="100%">
 </p>
 
-<p align="center"><b>Practicals and evidence for the Development Environments module, one folder per learning outcome.</b></p>
+<p align="center"><b>Practicals and evidence for the Development Environments module, one folder per practical.</b></p>
 
-1st year of DAM (Multiplatform Application Development). Each folder holds one practical: its source, the submitted report (`.odt` or `.pdf`), the grading rubric and step-by-step screenshots.
+1st year of DAM (Multiplatform Application Development). Each folder holds one practical. It contains some or all of these: source files, the submitted report (`.odt` or `.pdf`), the grading rubric and step-by-step screenshots.
 
 ```text
    RA2         RA3          RA4          RA5           RA6
@@ -49,7 +49,7 @@ Render a diagram from its `.puml` source with the PlantUML extension for VS Code
 | `ra2-instalacion-configuracion-y-automatizacion-ides/` | RA2 | Install and customise VS Code and IntelliJ IDEA; `HolaMundo.py` and the `mejora-hola-mundo/` theme screenshots | Each developer can customise the IDE |
 | `ra3-verificacion-funcionamiento-pruebas-depuracion/` | RA3 | `Calculadora` and `GestorFacturas` with JUnit 5 tests and a Mockito mock | Tests check behaviour; a mock stands in for a dependency |
 | `ra4a-control-de-versiones-git-y-github/` | RA4 | First Git repository, commits, branches and GitHub, step by step | Git records every committed change |
-| `ra4b-proyecto-fenix-refactorizacion/` | RA4 | Project Fénix: refactor `ProcesadorUsuarios` into a Maven project with tests, Javadoc and a CI workflow | Refactor only under green tests |
+| `ra4b-proyecto-fenix-refactorizacion/` | RA4 | Project Fénix: refactor `ProcesadorUsuarios` into a Maven project with tests, Javadoc and a CI workflow (inactive here: GitHub runs only the workflows in the root `.github/workflows/`) | Refactor only under green tests |
 | `ra5a-uml-a-codigo/` | RA5 | Logistics class diagram turned into Java classes | Forward engineering: model first |
 | `ra5b-codigo-a-uml/` | RA5 | Workshop Java classes turned into a class diagram | Reverse engineering: code first |
 
@@ -78,7 +78,7 @@ A Git quick reference sits at the root: [`github-git-cheat-sheet.pdf`](github-gi
 | Testing and build | JUnit 5, Mockito, Maven |
 | Version control | Git, Git Bash, GitHub, GitHub Desktop |
 | Modelling | PlantUML |
-| CI | GitHub Actions runs markdownlint on every Markdown file |
+| CI | GitHub Actions runs markdownlint on every Markdown file outside `target/` |
 
 ---
 
